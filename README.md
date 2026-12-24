@@ -1,10 +1,24 @@
 # Los Verdugos — Ordre II
-Portail RP du pôle opérationnel : formation, suivi des recrues, séances, contrats et coopération inter-pôles.
 
-## Publication
-Déposer index.html à la racine d'un nouveau dépôt GitHub. Dans Settings → Pages, choisir Deploy from a branch, main, /(root). Le portail fonctionne sans serveur et sans dépendances.
+[Ouvrir le portail](https://akasunaxv.github.io/los-verdugos/) · [Guide d'utilisation](https://akasunaxv.github.io/los-verdugos/#guide)
 
-## Utilisation
-Les fiches créées restent dans le stockage du navigateur de la personne qui les saisit. Elles ne sont ni partagées ni synchronisées. Le bouton Copier met en forme une fiche pour Discord. Le JSON permet de sauvegarder et transférer les registres entre appareils : ne pas publier ces fichiers en clair dans le dépôt. Le portail ne valide pas les grades, techniques ou décisions RP : les validations restent à la hiérarchie et aux MJ.
+## Pour tous les membres
 
-Guide officiel de référence : https://ricardoalbertopro-gif.github.io/guide-ordre-22/
+1. **Formation** → Recenser un membre : nom RP, grade, fonction, techniques, mentor et progression.
+2. Enregistrer puis **Exporter fiche** (JSON d'une seule fiche) ou **Copier** (texte prêt pour Discord).
+3. Envoyer la fiche au responsable par un canal RP autorisé. Le responsable fusionne le fichier dans son registre.
+4. **Contrats** : proposer des missions en brouillon, noter l'accord de l'autorité compétente, suivre le statut, remettre un rapport.
+5. **Coopération** : préparer et transmettre les demandes inter-pôles.
+
+## Pour le responsable
+
+- **Fusionner un fichier** ajoute les nouvelles entrées au registre personnel, sans écraser celles déjà présentes. Pour les membres, les doublons de nom RP sont aussi ignorés. Les modifications aux fiches existantes doivent être vérifiées et reportées par le responsable.
+- **Exporter mes registres** sauvegarde toutes les données personnelles du navigateur.
+- **Restaurer une sauvegarde** remplace les registres locaux après confirmation.
+- Les filtres et la recherche facilitent le recensement et le suivi.
+
+## Confidentialité
+
+Le site et son code sont publics. Les fiches restent dans le navigateur qui les saisit : les utilisateurs ne partagent pas automatiquement les données et le portail n'envoie rien à GitHub. Ne pas publier les exports JSON dans le dépôt. Ne pas y inscrire de données personnelles HRP. Les validations de grade, de technique et de mission restent à la hiérarchie et aux MJ.
+
+Guide de référence : https://ricardoalbertopro-gif.github.io/guide-ordre-22/
